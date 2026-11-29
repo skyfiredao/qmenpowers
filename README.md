@@ -8,6 +8,11 @@
 > — Zhang Zai, *Hengqu Four Maxims* (横渠四句)
 
 # Qi Men Dun Jia — Eight Gates Huaqi Array
+
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/skyfiredao/qmenpowers/version.svg)](https://yarkr.com/arks/skyfiredao/qmenpowers)
+<!-- yarkr:badges:end -->
+
 # 奇门遁甲 八门化气阵
 
 A pure-Bash Qi Men Dun Jia plate-setting engine with zero external dependencies.
@@ -911,6 +916,40 @@ Options:
   --tianqin=MODE      天禽 handling: "follow-tiannei" (default, follows Tiannei), "jikun", or "follow-zhifu"
   -h, --help          Show this help
 ```
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/skyfiredao/qmenpowers) as the ark [skyfiredao/qmenpowers](https://yarkr.com/arks/skyfiredao/qmenpowers), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync skyfiredao/qmenpowers
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:skyfiredao/qmenpowers/qmen-caiguan
+npx yarkr-cli add skill:skyfiredao/qmenpowers/qmen-dunjia
+npx yarkr-cli add skill:skyfiredao/qmenpowers/qmen-event
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add skyfiredao/qmenpowers
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/skyfiredao/qmenpowers`.
+<!-- yarkr:install:end -->
 
 ## Installation
 
